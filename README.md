@@ -18,7 +18,7 @@ Software Engineer at **WebVoxel Studio** in Sri Lanka. Since 2023 I've shipped w
 - 🐍 **Python:** automation scripts and backend services
 - 💳 **Payments & content:** Stripe / Stripe Connect, Sanity and Medusa
 - ✨ **Interactive UI:** Tailwind CSS, GSAP, Framer Motion, Three.js
-- 💼 Open to **Software Engineer** roles (full-stack or AI-focused): Sri Lanka & remote
+- 💼 Open to full-stack and AI-focused **Software Engineer** roles in Dubai, UAE, and remote opportunities.
 
 ```ts
 const aasir = {
