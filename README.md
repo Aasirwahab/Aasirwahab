@@ -1,52 +1,52 @@
-<h1 align="center">Hi, I'm Aasir Wahab 👋</h1>
-<h3 align="center">Full-Stack AI Engineer · Dubai, UAE</h3>
+<a href="https://aasir.dev/"><img src="./profile-header.svg" width="100%" alt="Aasir Wahab — Full-Stack AI Engineer in Dubai, UAE"></a>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/aasirwahab/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://aasir.dev/"><img src="https://img.shields.io/badge/aasir.dev-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
-  <a href="mailto:wahabaasir@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
+<p align="center"><a href="https://aasir.dev/work"><b>Portfolio</b></a>　·　<a href="https://www.linkedin.com/in/aasirwahab/">LinkedIn</a>　·　<a href="mailto:wahabaasir@gmail.com">Email me</a></p>
 
----
+I build AI tools for sales teams and interactive websites for shoppers and home buyers. I’m based in Dubai and open to full-stack and AI engineering roles locally or remotely.
 
-### About me
+## Selected work
 
-I build web apps and AI tools that help sales teams follow up after a conversation. I work mainly with Next.js, TypeScript, Python and PostgreSQL.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://insignar.com/"><img width="100%" src="https://aasir.dev/projects/insignar.png" alt="INSIGNAR website preview"></a>
+<h3><a href="https://insignar.com/">INSIGNAR ↗</a></h3>
+<strong>AI sales follow-up</strong>
+<p>I built the first production version. A prospect taps an NFC card to revisit a conversation, ask questions and book a meeting.</p>
+<sub>NFC · AI chat · Job queues</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.flowlead.live/"><img width="100%" src="https://aasir.dev/projects/crm.png" alt="LeadFlow website preview"></a>
+<h3><a href="https://www.flowlead.live/">LeadFlow ↗</a></h3>
+<strong>Sales CRM</strong>
+<p>I built a CSV import that catches errors and removes duplicate contacts before Claude researches and scores each lead.</p>
+<sub>TypeScript · Supabase · Trigger.dev</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://union-tower.vercel.app/"><img width="100%" src="https://aasir.dev/projects/union.png" alt="Union Tower website preview"></a>
+<h3><a href="https://union-tower.vercel.app/">Union Tower ↗</a></h3>
+<strong>Interactive property tour</strong>
+<p>I built a floor selector and 360° tours for comparing up to three residences, with a flat view for devices without WebGL.</p>
+<sub>Next.js · WebGL2 · GSAP</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://premium-ecommerce-liart.vercel.app/"><img width="100%" src="https://aasir.dev/projects/models.png" alt="The Runway website preview"></a>
+<h3><a href="https://premium-ecommerce-liart.vercel.app/">The Runway ↗</a></h3>
+<strong>Shoppable lookbook</strong>
+<p>I built a six-outfit lookbook. Shoppers can tap a piece to inspect it or add the whole outfit to their bag in one step.</p>
+<sub>Next.js · React · TypeScript</sub>
+</td>
+</tr>
+</table>
 
-- **INSIGNAR** — I built the first production version. An NFC tap or QR scan opens a personalised page where prospects can ask questions and book a meeting.
-- **LeadFlow** — I built a CRM that checks CSV imports for errors and duplicates before Claude researches and scores each lead.
+**More work**　 [AI booking agent](https://github.com/Aasirwahab/Ai-booking-system) · [Studio portfolio](https://github.com/Aasirwahab/studio-portfolio) · [All projects ↗](https://aasir.dev/work)
 
-I’m open to full-stack and AI engineering roles in Dubai and remote teams. [Explore my portfolio](https://aasir.dev/)
+## How I build
 
-### Tech stack
+**Interfaces**　 React, Next.js, TypeScript, Tailwind CSS, GSAP  
+**Backend & data**　 Node.js, Python, PostgreSQL, Supabase  
+**AI & automation**　 OpenAI tool calling, Claude, Trigger.dev
 
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,python,tailwind,postgres,aws,vercel,git,figma,threejs&perline=13" alt="Tech stack"/>
-</p>
-
-### Client work
-
-| Project | What it is | Live |
-|---|---|---|
-| Signature Aroma | E-commerce platform for a fragrance brand | [signaturearoma.co.uk](https://signaturearoma.co.uk) |
-| Paperhold | Business solutions website with a modern UI | [paperhold.lk](https://paperhold.lk) |
-| Vantange | Creative portfolio with immersive animations | — |
-| Aethereal | Architecture firm website with 3D elements | — |
-
-### Featured projects
-
-| Project | Description | Tech |
-|---|---|---|
-| [Ai-booking-system](https://github.com/Aasirwahab/Ai-booking-system) | AI-powered appointment booking SaaS with an OpenAI tool-calling agent | Next.js, TypeScript, Supabase, Clerk |
-| [CRM-final](https://github.com/Aasirwahab/CRM-final) · [live](https://crm-final-zeta.vercel.app) | LeadFlow: CRM for leads, sales pipelines and follow-ups | Next.js, TypeScript, Supabase |
-| [NFC-card](https://github.com/Aasirwahab/NFC-card) | INSIGNAR: NFC business cards that open a personalised page per prospect | Next.js, TypeScript, Supabase |
-| [studio-portfolio](https://github.com/Aasirwahab/studio-portfolio) · [live](https://studio-portfolio-inky-gamma.vercel.app) | Creative studio site with page transitions and a filterable work grid | Next.js, Tailwind CSS, Framer Motion |
-
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Aasirwahab&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aasirwahab&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages"/>
-</p>
-
-### Let's connect
-
-Hiring or building something with AI? I'm happy to talk. Reach me on [LinkedIn](https://www.linkedin.com/in/aasirwahab/) or by [email](mailto:wahabaasir@gmail.com).
+[Get in touch ↗](https://aasir.dev/contact)
