@@ -1,9 +1,9 @@
 <h1 align="center">Hi, I'm Aasir Wahab 👋</h1>
-<h3 align="center">Software Engineer · Building AI-powered web apps with Next.js, React &amp; Python</h3>
+<h3 align="center">Full-Stack AI Engineer · Dubai, UAE</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/aasirwahab/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://www.webvoxelstudio.uk/"><img src="https://img.shields.io/badge/WebVoxel_Studio-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
+  <a href="https://aasir.dev/"><img src="https://img.shields.io/badge/aasir.dev-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
   <a href="mailto:wahabaasir@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
@@ -11,25 +11,12 @@
 
 ### About me
 
-Software Engineer at **WebVoxel Studio** in Sri Lanka. Since 2023 I've shipped websites, web apps and AI features for businesses in e-commerce, tourism and corporate sectors, owning the work end to end from requirements and UI design through to deployment.
+I build web apps and AI tools that help sales teams follow up after a conversation. I work mainly with Next.js, TypeScript, Python and PostgreSQL.
 
-- 🤖 **AI features & agents:** LLM integrations, chatbots, assistants and workflow automation
-- 🧱 **Full-stack web apps:** Next.js, React, TypeScript, Node.js, Convex, REST APIs
-- 🐍 **Python:** automation scripts and backend services
-- 💳 **Payments & content:** Stripe / Stripe Connect, Sanity and Medusa
-- ✨ **Interactive UI:** Tailwind CSS, GSAP, Framer Motion, Three.js
-- 💼 Open to full-stack and AI-focused **Software Engineer** roles in Dubai, UAE, and remote opportunities.
+- **INSIGNAR** — I built the first production version. An NFC tap or QR scan opens a personalised page where prospects can ask questions and book a meeting.
+- **LeadFlow** — I built a CRM that checks CSV imports for errors and duplicates before Claude researches and scores each lead.
 
-```ts
-const aasir = {
-  role: "Software Engineer",
-  company: "WebVoxel Studio",
-  focus: ["AI-powered web apps", "AI agents & automation", "E-commerce"],
-  stack: ["TypeScript", "Next.js", "React", "Node.js", "Python", "PostgreSQL"],
-  creative: ["GSAP", "Framer Motion", "Three.js"],
-  cloud: ["AWS", "Vercel"],
-};
-```
+I’m open to full-stack and AI engineering roles in Dubai and remote teams. [Explore my portfolio](https://aasir.dev/)
 
 ### Tech stack
 
