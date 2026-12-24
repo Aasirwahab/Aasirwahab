@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Aasir Wahab, Full-Stack AI Engineer, Dubai, UAE">
+<defs><linearGradient id="ink" x2="1" y2=".3"><stop stop-color="#0a1221"/><stop offset="1" stop-color="#11283c"/></linearGradient><linearGradient id="wave" x2="1" y2=".35"><stop stop-color="#496ca7"/><stop offset=".55" stop-color="#68f5cf"/><stop offset="1" stop-color="#69a6ff"/></linearGradient></defs>
+<rect width="1200" height="340" rx="22" fill="url(#ink)"/>
+<g fill="none" stroke="url(#wave)" stroke-width="1.7">
+<path d="M 630 345 C 800 315 865 -160 1030 95 S 1230 40 1300 0"/>
+<path d="M 630 348 C 800 307 865 -146 1030 100 S 1230 33 1300 6"/>
+<path d="M 630 351 C 800 299 865 -132 1030 105 S 1230 26 1300 12"/>
+<path d="M 630 354 C 800 291 865 -118 1030 110 S 1230 19 1300 18"/>
+<path d="M 630 357 C 800 283 865 -104 1030 115 S 1230 12 1300 24"/>
+<path d="M 630 360 C 800 275 865 -90 1030 120 S 1230 5 1300 30"/>
+<path d="M 630 363 C 800 267 865 -76 1030 125 S 1230 -2 1300 36"/>
+<path d="M 630 366 C 800 259 865 -62 1030 130 S 1230 -9 1300 42"/>
+<path d="M 630 369 C 800 251 865 -48 1030 135 S 1230 -16 1300 48"/>
+<path d="M 630 372 C 800 243 865 -34 1030 140 S 1230 -23 1300 54"/>
+<path d="M 630 375 C 800 235 865 -20 1030 145 S 1230 -30 1300 60"/>
+<path d="M 630 378 C 800 227 865 -6 1030 150 S 1230 -37 1300 66"/>
+<path d="M 630 381 C 800 219 865 8 1030 155 S 1230 -44 1300 72"/>
+<path d="M 630 384 C 800 211 865 22 1030 160 S 1230 -51 1300 78"/>
+<path d="M 630 387 C 800 203 865 36 1030 165 S 1230 -58 1300 84"/>
+<path d="M 630 390 C 800 195 865 50 1030 170 S 1230 -65 1300 90"/>
+<path d="M 630 393 C 800 187 865 64 1030 175 S 1230 -72 1300 96"/>
+<path d="M 630 396 C 800 179 865 78 1030 180 S 1230 -79 1300 102"/>
+<path d="M 630 399 C 800 171 865 92 1030 185 S 1230 -86 1300 108"/>
+<path d="M 630 402 C 800 163 865 106 1030 190 S 1230 -93 1300 114"/>
+<path d="M 630 405 C 800 155 865 120 1030 195 S 1230 -100 1300 120"/>
+<path d="M 630 408 C 800 147 865 134 1030 200 S 1230 -107 1300 126"/>
+<path d="M 630 411 C 800 139 865 148 1030 205 S 1230 -114 1300 132"/>
+<path d="M 630 414 C 800 131 865 162 1030 210 S 1230 -121 1300 138"/>
+<path d="M 630 417 C 800 123 865 176 1030 215 S 1230 -128 1300 144"/>
+<path d="M 630 420 C 800 115 865 190 1030 220 S 1230 -135 1300 150"/>
+<path d="M 630 423 C 800 107 865 204 1030 225 S 1230 -142 1300 156"/>
+<path d="M 630 426 C 800 99 865 218 1030 230 S 1230 -149 1300 162"/>
+<path d="M 630 429 C 800 91 865 232 1030 235 S 1230 -156 1300 168"/>
+<path d="M 630 432 C 800 83 865 246 1030 240 S 1230 -163 1300 174"/>
+<path d="M 630 435 C 800 75 865 260 1030 245 S 1230 -170 1300 180"/>
+<path d="M 630 438 C 800 67 865 274 1030 250 S 1230 -177 1300 186"/>
+<path d="M 630 441 C 800 59 865 288 1030 255 S 1230 -184 1300 192"/>
+<path d="M 630 444 C 800 51 865 302 1030 260 S 1230 -191 1300 198"/>
+<path d="M 630 447 C 800 43 865 316 1030 265 S 1230 -198 1300 204"/>
+<path d="M 630 450 C 800 35 865 330 1030 270 S 1230 -205 1300 210"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif"><circle cx="69" cy="65" r="7" fill="#67f5cd"/><text x="90" y="72" font-size="20" font-weight="bold" letter-spacing="4" fill="#83f4d7">DUBAI, UAE</text><text x="56" y="183" font-size="91" font-weight="bold" letter-spacing="-4" fill="#f6faff">Aasir Wahab<tspan fill="#67f5cd">.</tspan></text><text x="61" y="242" font-size="37" fill="#d1e3f7">Full-Stack AI Engineer</text><text x="62" y="299" font-size="22" font-family="monospace" fill="#83f4d7">aasir.dev  ↗</text></g></svg>
