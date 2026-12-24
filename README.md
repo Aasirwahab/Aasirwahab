@@ -43,10 +43,4 @@ I build AI tools for sales teams and interactive websites for shoppers and home 
 
 **More work**　 [AI booking agent](https://github.com/Aasirwahab/Ai-booking-system) · [Studio portfolio](https://github.com/Aasirwahab/studio-portfolio) · [All projects ↗](https://aasir.dev/work)
 
-## How I build
-
-**Interfaces**　 React, Next.js, TypeScript, Tailwind CSS, GSAP  
-**Backend & data**　 Node.js, Python, PostgreSQL, Supabase  
-**AI & automation**　 OpenAI tool calling, Claude, Trigger.dev
-
-[Get in touch ↗](https://aasir.dev/contact)
+<a href="https://aasir.dev/contact"><img src="./engineering-stack.svg" width="100%" alt="How I build — Interfaces: React, Next.js, TypeScript, Tailwind CSS and GSAP. Backend and data: Node.js, Python, PostgreSQL and Supabase. AI and automation: OpenAI tool calling, Claude and Trigger.dev. Get in touch."></a>
